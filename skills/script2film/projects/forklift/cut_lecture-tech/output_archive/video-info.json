@@ -1,0 +1,83 @@
+{
+  "schema": "editkin.video-archive/v1",
+  "title": "不是車，是輪子上的蹺蹺板：堆高機的運作原理",
+  "summary": "以槓桿力矩解說堆高機以前輪為支點、後方鑄鐵配重平衡貨物；接著說明三點穩定支撐、重心越界造成側翻的風險，以及液壓系統的增力作用。",
+  "language": "zh-TW",
+  "video": {
+    "originalPath": "I:\\Mark\\my-kb\\skills\\script2film\\projects\\forklift\\cut_lecture-tech\\output.mp4",
+    "sha256": "a9e70ab65481bccbae35897b4a1a8df06434a23ad181ea02ce3179dfcb6578f1",
+    "bytes": 7337424,
+    "durationSeconds": 42.4,
+    "width": 1920,
+    "height": 1080,
+    "frameRate": "30/1",
+    "videoCodec": "h264",
+    "audioCodec": "aac-lc",
+    "audioSampleRateHz": 48000,
+    "audioChannels": 2
+  },
+  "beats": [
+    {
+      "id": "B1",
+      "start": 0.0,
+      "end": 7.12,
+      "narrationStart": 0.53,
+      "narration": "很多人以為堆高機是一輛車，但物理上，它是一台長了輪子的巨型蹺蹺板。",
+      "visual": "直覺印象與物理本質對照；堆高機作為輪子上的蹺蹺板。"
+    },
+    {
+      "id": "B2",
+      "start": 7.12,
+      "end": 14.82,
+      "narrationStart": 7.37,
+      "narration": "前輪就是支點，前面的貨物有多重，車尾沉重的鑄鐵配重就必須頂住多大的力矩。",
+      "visual": "貨物重量、前懸距離、配重重量與車身軸距的槓桿平衡公式。"
+    },
+    {
+      "id": "B3",
+      "start": 14.82,
+      "end": 23.72,
+      "narrationStart": 15.07,
+      "narration": "一般的汽車靠四點支撐，但堆高機的後輪轉向軸只有一個中心支點，在地面構成一個脆弱的穩定性三角形。",
+      "visual": "一般汽車四點支撐與堆高機三點穩定支撐比較。"
+    },
+    {
+      "id": "B4",
+      "start": 23.72,
+      "end": 33.46,
+      "narrationStart": 23.97,
+      "narration": "只要貨叉升得太高、急轉彎或者路面傾斜，整個系統的重心一旦甩出三角形底座，幾噸重的車身就會瞬間側翻。",
+      "visual": "貨叉升高、急轉彎、路面傾斜三種側翻誘因；重心越出支撐底座。"
+    },
+    {
+      "id": "B5",
+      "start": 33.46,
+      "end": 42.4,
+      "narrationStart": 33.71,
+      "narration": "加上不可壓縮的液壓系統倍增力量，堆高機靠的不是引擎馬力，而是一場精密的物理力矩拔河。",
+      "visual": "液壓系統與槓桿力矩組成堆高機搬運物理系統。"
+    }
+  ],
+  "qualityCheck": {
+    "status": "PASS",
+    "audioVideoDurationSeconds": 42.4,
+    "midFilmBlackFrames": 0,
+    "integratedLufs": -14.0,
+    "truePeakDbtp": -2.4,
+    "reportOnly": {
+      "first30LongestUnchangedSeconds": 30.0
+    }
+  },
+  "archiveContents": [
+    "README.md",
+    "video-info.json",
+    "doc.json",
+    "beats.json",
+    "subtitles_zh.srt",
+    "plan.json",
+    "output.check.json",
+    "source-video-contact-1.png",
+    "source-video-contact-2.png"
+  ],
+  "sourceVideoRemoved": true
+}

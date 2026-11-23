@@ -1,0 +1,61 @@
+{
+ "video": "I:\\Mark\\my-kb\\skills\\script2film\\projects\\forklift\\ai_support_images\\forklift_explainer_ai_images_enlarged_final.mp4",
+ "ok": true,
+ "items": [
+  {
+   "code": "av_len",
+   "item": "video and audio lengths within 3 frames (0.100s)",
+   "ok": true,
+   "value": "video 42.400s, audio 42.400s",
+   "notes": []
+  },
+  {
+   "code": "last_frame",
+   "item": "last video frame within 3 frames of the file length",
+   "ok": true,
+   "value": "last frame ends 42.400s, file 42.400s",
+   "notes": []
+  },
+  {
+   "code": "black_mid",
+   "item": "no black frames inside the film",
+   "ok": true,
+   "value": "0 found",
+   "notes": []
+  },
+  {
+   "code": "loudness",
+   "item": "loudness -14.0±0.8 LUFS",
+   "ok": true,
+   "value": -14.0,
+   "notes": []
+  },
+  {
+   "code": "peak",
+   "item": "peak ≤ -1.0 dBTP",
+   "ok": true,
+   "value": -2.4,
+   "notes": []
+  }
+ ],
+ "listed": [
+  {
+   "code": "stale",
+   "item": "inputs fingerprint (listed, not blocking)",
+   "value": "no record"
+  },
+  {
+   "code": "quiet",
+   "item": "quietest 5% of the sound (listed, not blocking)",
+   "value": "-55.5 dB"
+  },
+  {
+   "code": "first30",
+   "item": "longest stretch without a new picture in the first 30 s, cover left out (listed, not blocking)",
+   "value": "30.0s; over 5s (FORMAT §4c)"
+  }
+ ],
+ "size": 4597142,
+ "sha256": "e9d0be7c7704f54095d2fd00a7c262eb8e977b8551a1a35b8b5853194028eff6",
+ "skipped": []
+}

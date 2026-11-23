@@ -1,0 +1,12 @@
+Use case: product-mockup
+Asset type: landscape vehicle-rental promotional concept image
+Primary request: Create a photorealistic, polished commercial vehicle image of a generic Taiwanese 5-ton, 14-foot extended-frame light truck suitable for a rental company's fleet.
+Scene/background: clean outdoor vehicle-rental depot, neutral light-gray concrete, soft overcast daylight, uncluttered background.
+Subject: one medium-duty cab-over six-wheel truck, left-facing, white cab, long 14-foot open frame cargo bed with sturdy silver aluminum side gates and visible support rails; plausible Taiwanese truck proportions, one front axle and rear dual tires.
+Style/medium: premium photorealistic automotive advertising photography, realistic materials, balanced contrast, sharp vehicle details.
+Composition/framing: full truck completely in frame with safe margins; near-perfect side profile with a slight front three-quarter view, cargo-bed near side almost parallel to the camera. Leave a large, flat, light-colored, unobstructed panel on the near side of the cargo bed for later Chinese lettering.
+Lighting/mood: bright but soft daylight, professional, reliable, clean.
+Color palette: white cab, silver frame body, restrained navy-blue accent strip; natural neutral background.
+Text (verbatim): none in the generated image; the exact Traditional Chinese wording will be added in post.
+Constraints: generic 5-ton extended-frame cargo truck concept; six wheels; long cargo bed visibly longer than the cab; realistic wheels, axles, rails and chassis; the side panel must be a flat, continuous light-colored rectangle with good contrast for later lettering.
+Avoid: enclosed box van, short-bed pickup, tractor trailer, extra axles, distorted wheels, duplicate vehicle, people, other vehicles, visible license plate text, any logo, emblem, brand mark, watermark, lettering, numbers or signage.

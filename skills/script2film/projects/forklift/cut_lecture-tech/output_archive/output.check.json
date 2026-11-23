@@ -1,5 +1,5 @@
 {
- "video": "I:\\Mark\\my-kb\\skills\\script2film\\projects\\forklift\\ai_support_images\\output_with_ai_illustrations.mp4",
+ "video": "I:\\Mark\\my-kb\\skills\\script2film\\projects\\forklift\\cut_lecture-tech\\output.mp4",
  "ok": true,
  "items": [
   {
@@ -36,6 +36,18 @@
    "ok": true,
    "value": -2.4,
    "notes": []
+  },
+  {
+   "code": "timeline_len",
+   "item": "length vs subtitle timeline ≤ 0.05s",
+   "ok": true,
+   "value": "42.40 vs 42.40"
+  },
+  {
+   "item": "no subtitles under 0.5s",
+   "ok": true,
+   "value": "0 found",
+   "notes": []
   }
  ],
  "listed": [
@@ -55,7 +67,22 @@
    "value": "30.0s; over 5s (FORMAT §4c)"
   }
  ],
- "size": 5280838,
- "sha256": "fbe22e7495a9f5752b28f66a3140d4df6fa447fcd543324d2290396f4853256a",
- "skipped": []
+ "skipped": [],
+ "size": 7337424,
+ "sha256": "a9e70ab65481bccbae35897b4a1a8df06434a23ad181ea02ce3179dfcb6578f1",
+ "sheet": "sheet.jpg",
+ "frozen": [
+  {
+   "beat": "B4",
+   "at": 25.97,
+   "seconds": 5.77
+  }
+ ],
+ "sparse": [],
+ "blank_open": [],
+ "short_subs": {
+  "source": "final.srt",
+  "fail": [],
+  "warn": []
+ }
 }
