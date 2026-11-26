@@ -2,17 +2,17 @@
 
 ## 目前做到哪
 
-**1. 完成主動型 ETF 第 123 次持股日更（20261123）📊**
-- **歷史 Excel**：`wiki/金融投資/主動型ETF持股明細.xlsx` 成功追加 `20261123` 分頁，保留所有歷史分頁無損。
-- **數據量**：涵蓋 31 檔主動型 ETF，共 1,674 筆持股明細。
-- **每日個股合計**：累計已達 24,865 列歷史資料（34 個交易日）。
-- **週加減碼**：週加碼 146 筆、週減碼 82 筆。
+**1. 完成主動型 ETF 第 126 次持股日更（20261126）📊**
+- **歷史 Excel**：`wiki/金融投資/主動型ETF持股明細.xlsx` 成功追加 `20261126` 分頁，保留 37 個歷史日期分頁與歷史比對資料無損。
+- **數據量**：涵蓋 31 檔主動型 ETF，共 1,695 筆持股明細。
+- **每日個股合計**：累計已達 26,976 列歷史資料（37 個交易日）。
+- **週加減碼**：週加碼 391 筆、週減碼 153 筆。
 - **圖表與儀表板**：
-  - `wiki/金融投資/images/20261123_additions.png`
-  - `wiki/金融投資/images/20261123_reductions.png`
+  - `wiki/金融投資/images/20261126_additions.png`
+  - `wiki/金融投資/images/20261126_reductions.png`
   - `wiki/金融投資/images/active_etf_top_additions.png`
   - `wiki/金融投資/images/active_etf_top_reductions.png`
-  - `wiki/金融投資/dashboard_data.js` 重新計算 432 檔股票歷史趨勢與買賣訊號完成。
+  - `wiki/金融投資/dashboard_data.js` 重新計算 436 檔股票歷史走勢與技術訊號完成。
 - **變動總覽與彙總**：
   - `wiki/金融投資/主動型ETF持股變動.md` 已嵌入最新圖表與異動分析。
   - `wiki/金融投資/主動型ETF持股彙總.md` 與 `台灣ETF比較清單.xlsx` 已完成同步。
@@ -23,22 +23,22 @@
 
 ## 目前狀態
 
-✅ **全系統正常運作，持股數據庫與儀表板已更新至最新狀態，無任何卡關。**
+✅ **全系統正常運作，持股數據庫與儀表板已更新至最新狀態（第 126 次），無任何卡關。**
 - 乾淨工作區，敏感資訊安全掃描通過。
 
 ## 下一步
 
-1. **2026-11-24（週二）盤後**：執行第 124 次主動型 ETF 持股日更
+1. **2026-11-27（週五）盤後**：執行第 127 次主動型 ETF 持股日更與本週完整結算
    ```powershell
    python skills/active-etf-holdings/scripts/collect_active_etf_holdings.py --output-dir wiki/金融投資
    python skills/active-etf-holdings/scripts/add_weekly_summary.py --excel wiki/金融投資/主動型ETF持股明細.xlsx
    python skills/active-etf-holdings/scripts/add_daily_stock_total.py --xlsx wiki/金融投資/主動型ETF持股明細.xlsx
    python skills/active-etf-holdings/scripts/generate_dashboard_data.py
    ```
-2. **短影音推播（可選）**：可隨時發布堆高機短影音至社群平台（YouTube Shorts / IG Reels / TikTok）。
+2. **短影音推播（可選）**：可視需要掛載 `subtitles_zh.srt` 上傳 YouTube / FB / IG。
 
 ## 最後更新
 
-- **日期時間**：2026-11-23（週一）21:38
+- **日期時間**：2026-11-26（週四）22:18
 - **更新者**：Antigravity @ DESKTOP-GIM4VFP
-- **Git push 狀態**：已推送
+- **Git push 狀態**：已同步推送至 origin/main
