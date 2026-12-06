@@ -410,3 +410,7 @@
 - **每日個股合計同步**：執行 `add_daily_stock_total.py`，順利在 Excel 中更新「每日個股合計」工作表，累計共 83 個交易日的資料（62,605 列）。
 - **Dashboard 數據重新產生**：執行 `generate_dashboard_data.py`，更新 [dashboard_data.js](file:///i:/Mark/my-kb/wiki/金融投資/dashboard_data.js) 供前端網頁載入（包含 563 檔個股收盤價歷史數據）。
 - **報告與圖表生成**：同步重新生成 [主動型ETF持股彙總.md](file:///i:/Mark/my-kb/wiki/金融投資/主動型ETF持股彙總.md) 與 [主動型ETF持股變動.md](file:///i:/Mark/my-kb/wiki/金融投資/主動型ETF持股變動.md)，並生成 `20260918_additions.png` 和 `20260918_reductions.png`，更新固定檔名視覺化圖表。
+
+## [2026-12-06] skill & ingest | 註冊 voxcpm2-voice-cloner 技能與整理烘焙食譜新檔
+- **技能標準化與三重鏡像同步**：於 [skills/voxcpm2-voice-cloner/SKILL.md](file:///i:/Mark/my-kb/skills/voxcpm2-voice-cloner/SKILL.md) 建立標準 Skill 定義，並同步鏡像至 [`.agents/skills/voxcpm2-voice-cloner/SKILL.md`](file:///i:/Mark/my-kb/.agents/skills/voxcpm2-voice-cloner/SKILL.md) 與 [`.opencode/skills/voxcpm2-voice-cloner/SKILL.md`](file:///i:/Mark/my-kb/.opencode/skills/voxcpm2-voice-cloner/SKILL.md)；同步更新 [opencode.json](file:///i:/Mark/my-kb/opencode.json)、[AGENTS.md](file:///i:/Mark/my-kb/AGENTS.md)、[README.md](file:///i:/Mark/my-kb/README.md) 與 [docs/AGENT_SHARED_SKILLS.md](file:///i:/Mark/my-kb/docs/AGENT_SHARED_SKILLS.md)。
+- **烘焙食譜整理與索引註冊**：為 [天使蛋糕食譜.md](file:///i:/Mark/my-kb/wiki/烘培食譜/天使蛋糕食譜.md) 與 [蘭姆葡萄夾心餅食譜.md](file:///i:/Mark/my-kb/wiki/烘培食譜/蘭姆葡萄夾心餅食譜.md) 補齊 YAML frontmatter 與製作指南圖表嵌入（`天使蛋糕烘焙指南.png`、`蘭姆葡萄夾心餅製作全攻略.png`），並於 [index.md](file:///i:/Mark/my-kb/index.md) 註冊條目。

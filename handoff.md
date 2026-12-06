@@ -1,30 +1,24 @@
-# Handoff — 主動型 ETF 知識庫
+# Handoff — 主動型 ETF 與個人知識庫
 
 ## 目前做到哪
 
-**1. 完成主動型 ETF 第 132 次持股日更與本週完整結算（20261204）📊**
-- **歷史 Excel**：`wiki/金融投資/主動型ETF持股明細.xlsx` 成功追加 `20261204` 分頁，保留 43 個歷史日期分頁與歷史比對資料無損。
-- **數據量**：涵蓋 31 檔主動型 ETF，共 1,713 筆持股明細。
-- **每日個股合計**：累計已達 31,184 列歷史資料（43 個交易日完整紀錄）。
-- **週加減碼**：本週週加碼 347 筆、週減碼 223 筆（20261127 → 20261204 完整結算）。
-- **圖表與儀表板**：
-  - `wiki/金融投資/images/20261204_additions.png`
-  - `wiki/金融投資/images/20261204_reductions.png`
-  - `wiki/金融投資/images/active_etf_top_additions.png`
-  - `wiki/金融投資/images/active_etf_top_reductions.png`
-  - `wiki/金融投資/dashboard_data.js` 重新計算 451 檔股票歷史走勢與技術訊號完成。
-- **變動總覽與彙總**：
-  - `wiki/金融投資/主動型ETF持股變動.md` 已嵌入最新圖表與異動分析。
-  - `wiki/金融投資/主動型ETF持股彙總.md` 與 `台灣ETF比較清單.xlsx` 已完成同步。
+**1. 補齊並三平台同步 `voxcpm2-voice-cloner` 技能 🧩🎙️**
+- **Repo 確認**：確認本機 `skills/voxcpm2-voice-cloner/` 已完整部署 `https://github.com/mathruffian-dot/voxcpm2-voice-cloner.git`（已錄製 `Mark` 與 `嚴心` 兩組聲線，`.gpu_type` 為 `cpu`）。
+- **技能標準化與鏡像**：建立標準 `SKILL.md` 並完成三方一致鏡像（`skills/voxcpm2-voice-cloner/SKILL.md`、`.agents/skills/voxcpm2-voice-cloner/SKILL.md`、`.opencode/skills/voxcpm2-voice-cloner/SKILL.md`）。
+- **權限與索引**：同步更新 `opencode.json`（新增 `"voxcpm2-voice-cloner": "allow"`）、`AGENTS.md`、`README.md` 與 `docs/AGENT_SHARED_SKILLS.md`。
 
-**2. Script2Film VOX 科普短影音《堆高機的運作原理》成果 🚜🎬**
-- **成片**：`skills/script2film/projects/forklift/cut_lecture-tech/output.mp4`（42.40 秒，1080p，-14.0 LUFS，已驗證合格）。
-- **字幕**：`skills/script2film/projects/forklift/cut_lecture-tech/subtitles_zh.srt`。
+**2. 烘焙食譜新檔整理與索引歸檔 🥐🍰**
+- **天使蛋糕食譜**：`wiki/烘培食譜/天使蛋糕食譜.md` 補齊 YAML frontmatter、保留 6 吋雙份乳化配方並連結 `[[香草天使蛋糕]]`，文末嵌入 `![[天使蛋糕烘焙指南.png]]`。
+- **蘭姆葡萄夾心餅食譜**：`wiki/烘培食譜/蘭姆葡萄夾心餅食譜.md` 補齊 YAML frontmatter，文末嵌入 `![[蘭姆葡萄夾心餅製作全攻略.png]]`。
+- **知識庫索引與日誌**：於 `index.md` 完成註冊並於 `log.md` 記錄操作。
+
+**3. 前次主動型 ETF 第 132 次持股日更暨本週結算（20261204）📊**
+- 歷史 Excel `wiki/金融投資/主動型ETF持股明細.xlsx` 已更新至 `20261204`（43 個交易日、31,184 列每日個股合計、451 檔標的 `dashboard_data.js`）。
 
 ## 目前狀態
 
-✅ **全系統正常運作，持股數據庫與儀表板已更新至最新狀態（第 132 次週結算完成），無任何卡關。**
-- 乾淨工作區，敏感資訊安全掃描通過。
+✅ **知識庫、Skill 註冊與烘焙食譜皆已歸檔就緒，工作區安全掃描通過。**
+- ⚠️ **已知本機環境待修項目**：`skills/voxcpm2-voice-cloner/.venv/pyvenv.cfg` 目前指向不存在的 `Python312` 路徑（本機為 Python 3.14，`uv` 快取有 `cpython-3.12.14`）；下次若要在本機實跑語音克隆，需先重整或重建 `.venv`。
 
 ## 下一步
 
@@ -35,10 +29,10 @@
    python skills/active-etf-holdings/scripts/add_daily_stock_total.py --xlsx wiki/金融投資/主動型ETF持股明細.xlsx
    python skills/active-etf-holdings/scripts/generate_dashboard_data.py
    ```
-2. **短影音推播（可選）**：可視需要掛載 `subtitles_zh.srt` 上傳 YouTube / FB / IG。
+2. **修復 `voxcpm2-voice-cloner/.venv`（要使用聲音克隆時）**：利用 `uv`（已快取 Python 3.12.14）或重新執行 `install.ps1` 建立可用環境並實測 `Mark` / `嚴心` 聲線生成。
 
 ## 最後更新
 
-- **日期時間**：2026-12-04（週五）21:57
+- **日期時間**：2026-12-06（週日）19:40
 - **更新者**：Antigravity @ DESKTOP-GIM4VFP
 - **Git push 狀態**：已同步推送至 origin/main

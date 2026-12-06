@@ -74,6 +74,10 @@
 
 旅遊照片與影片丟給 AI，用講的剪成直式 9:16 高質感旅遊 Vlog。支援 iPhone HEIC 照片與 HDR 影片色彩校正（tonemap 至 BT.709 防灰）、中心滿版裁切、細手寫/黑體字幕排版、黑色陰影、安全邊界檢查、場景帶字 Contact Sheet 總覽預覽與 400px 手機尺寸自檢，確認後一鍵透過 FFmpeg 剪輯輸出。包含 `check_env.py`、`heic_hdr_converter.py`、`vlog_builder.py` 輔助工具。
 
+### `voxcpm2-voice-cloner`（本地 VoxCPM2 聲音克隆與語音生成）
+
+源自 `mathruffian-dot/voxcpm2-voice-cloner`，支援以已錄製聲線（如 `Mark`、`嚴心`）執行 `clone.py` 語音克隆與 `dialogue.py` 多角色對話拼接，並提供 `app.py` Gradio 網頁錄音介面新增聲線；於 `skills/voxcpm2-voice-cloner/` 與 `.agents/skills/`、`.opencode/skills/` 皆已補齊標準 `SKILL.md` 與 `opencode.json` 權限。
+
 ## 建議使用順序
 
 1. 先讀 `video-production-workflow`：決定影片類型、平台、長度、受眾與策略。

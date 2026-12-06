@@ -18,7 +18,8 @@
       "social-post": "allow",
       "hunyuan-browser-3d-animation": "allow",
       "veo_promo_animation": "allow",
-      "ai-vlog": "allow"
+      "ai-vlog": "allow",
+      "voxcpm2-voice-cloner": "allow"
     }
   },
   "mcp": {

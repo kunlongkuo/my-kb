@@ -2,6 +2,32 @@
 
 > 本文件記錄專案的重要里程碑與進度，供 AI Agent 交接或團隊成員快速掌握現況。
 
+## 2026-12-06 ── `voxcpm2-voice-cloner` 技能標準化同步與烘焙食譜歸檔
+
+### ✅ 完成
+
+1. **確認並標準化註冊 `voxcpm2-voice-cloner` 技能**：
+   - 驗證 `skills/voxcpm2-voice-cloner/` 對應 `mathruffian-dot/voxcpm2-voice-cloner` 倉庫，本機已有 `Mark`、`嚴心` 聲線樣本。
+   - 建立標準 `SKILL.md` 並三重同步至 `skills/voxcpm2-voice-cloner/`、`.agents/skills/voxcpm2-voice-cloner/` 與 `.opencode/skills/voxcpm2-voice-cloner/`（SHA-256 驗證一致）。
+   - 更新 `opencode.json`（新增技能授權）、`AGENTS.md`、`README.md` 與 `docs/AGENT_SHARED_SKILLS.md`。
+2. **整理並歸檔烘焙食譜新檔**：
+   - 為 `wiki/烘培食譜/天使蛋糕食譜.md`（6 吋雙份乳化版，保留與丙級配方 `香草天使蛋糕.md` 之區隔並建立互連）與 `wiki/烘培食譜/蘭姆葡萄夾心餅食譜.md` 補齊 YAML frontmatter，嵌入對應圖表 `天使蛋糕烘焙指南.png` 與 `蘭姆葡萄夾心餅製作全攻略.png`。
+   - 同步更新全域索引 `index.md` 與操作日誌 `log.md`。
+
+### ⚠️ 重要發現（決策與接手須知）
+- 實測 `skills/voxcpm2-voice-cloner/.venv/Scripts/python.exe` 發現 `pyvenv.cfg` 指向不存在的 `Python312` 路徑（本機目前為 Python 3.14，`uv` 快取有 `cpython-3.12.14`）；保留原樣未強行覆蓋，待實際需要執行聲音克隆時再重整 `.venv`。
+
+### 📁 更新檔案
+- `skills/voxcpm2-voice-cloner/SKILL.md`（本機忽略目錄）
+- `.agents/skills/voxcpm2-voice-cloner/SKILL.md`
+- `.opencode/skills/voxcpm2-voice-cloner/SKILL.md`
+- `opencode.json`、`AGENTS.md`、`README.md`、`docs/AGENT_SHARED_SKILLS.md`
+- `wiki/烘培食譜/天使蛋糕食譜.md`、`wiki/烘培食譜/天使蛋糕烘焙指南.png`
+- `wiki/烘培食譜/蘭姆葡萄夾心餅食譜.md`、`wiki/烘培食譜/蘭姆葡萄夾心餅製作全攻略.png`
+- `index.md`、`log.md`、`每日筆記/2026-12-06.md`
+
+---
+
 ## 2026-12-04 ── 主動型 ETF 持股日更與本週完整結算（第 132 次）
 
 ### ✅ 完成
