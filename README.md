@@ -53,6 +53,7 @@
 | AI 語音精剪 | `skills/video-use` 對話驅動之 AI 自動逐字稿與口播贅詞/死空間精剪 |
 | 原理解說動畫 | `skills/motion-explainer` 系列（HyperFrames 動畫、授權照片證據卡、H3 AI 影片、品味規範與審查） |
 | AI 短劇編劇 | `skills/shanshiba-drama` 預設 9:16 直式 Shorts / 指定 16:9 橫式 MiniMax H3 短劇創作、試映讀本、drama-hooks 與單鏡 ≤12 秒拆鏡契約 |
+| 山獅霸純 Flow 製片 | `skills/shanshiba-workflow-pure-flow` 純雲端 Google Flow 短片方案（`chrome-devtools` MCP 生圖/影片/`@語音`＋純 `ffmpeg` 組裝與自審，免本機 GPU/ComfyUI） |
 | 3D 空間預演 | `skills/blender-previs` Blender 白模鎖定機位、空間防漂移、布置圖檢查與運鏡交付包 |
 | 圖片轉 3D 角色動畫 | `skills/hunyuan-browser-3d-animation` 混元網頁 Browser Use 建模、Mixamo 綁骨與 Blender 修整 |
 | Flow/Veo 宣傳動畫 | `skills/veo_promo_animation` 得獎貼文與活動海報轉 1080p 影片、Google Flow / Veo 片段生成 |

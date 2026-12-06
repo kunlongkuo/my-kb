@@ -2,11 +2,16 @@
 
 > 本文件記錄專案的重要里程碑與進度，供 AI Agent 交接或團隊成員快速掌握現況。
 
-## 2026-12-06 ── `voxcpm2-voice-cloner` 技能標準化同步與烘焙食譜歸檔
+## 2026-12-06 ── `shanshiba-workflow-pure-flow` 技能與環境建置、`voxcpm2-voice-cloner` 同步與烘焙食譜歸檔
 
 ### ✅ 完成
 
-1. **確認並標準化註冊 `voxcpm2-voice-cloner` 技能**：
+1. **建置並註冊 `shanshiba-workflow-pure-flow` 技能與執行環境**：
+   - 複製 `https://github.com/mathruffian-dot/shanshiba-workflow-pure-flow.git` 至 `skills/shanshiba-workflow-pure-flow/`（並加入 `.gitignore`）。
+   - 執行 `tools/hardware_check.py` 確認 Windows 11 / Python 3.14.7 / Node v24.21.0 / ffmpeg 9.0.2 / Chrome 158，無 NVIDIA CUDA GPU，採純雲端 Google Flow 路線；安裝 `opencv-python`（`cv2 5.1.0`）並通過 `tools/preflight.py selftest` 與 `flow/flow_stage.py check-lines`。
+   - 執行 `setup/install_chrome_devtools_mcp.py`，將 `chrome-devtools-mcp@1.15.0 --autoConnect` 寫入 `C:\Users\Mark\.gemini\config\mcp_config.json`（保留既有 `editkin`）。
+   - 建立標準 `SKILL.md` 並三重同步至 `skills/shanshiba-workflow-pure-flow/`、`.agents/skills/shanshiba-workflow-pure-flow/` 與 `.opencode/skills/shanshiba-workflow-pure-flow/`（SHA-256 驗證一致），更新 `opencode.json`、`AGENTS.md`、`README.md`、`docs/AGENT_SHARED_SKILLS.md` 與 `log.md`。
+2. **確認並標準化註冊 `voxcpm2-voice-cloner` 技能**（已於前次提交）：
    - 驗證 `skills/voxcpm2-voice-cloner/` 對應 `mathruffian-dot/voxcpm2-voice-cloner` 倉庫，本機已有 `Mark`、`嚴心` 聲線樣本。
    - 建立標準 `SKILL.md` 並三重同步至 `skills/voxcpm2-voice-cloner/`、`.agents/skills/voxcpm2-voice-cloner/` 與 `.opencode/skills/voxcpm2-voice-cloner/`（SHA-256 驗證一致）。
    - 更新 `opencode.json`（新增技能授權）、`AGENTS.md`、`README.md` 與 `docs/AGENT_SHARED_SKILLS.md`。

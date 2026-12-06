@@ -58,6 +58,10 @@
 - **`motion-design`**：動畫品味規則（緩動、節奏、停留、中文排版、三色配色數值化）。
 - **`review-loop`**：自我審查迴圈（Contact sheet 截圖拼接檢查表）。
 
+### `shanshiba-workflow-pure-flow`（山獅霸純雲端 Google Flow AI 短片工作流）
+
+源自 `mathruffian-dot/shanshiba-workflow-pure-flow`，將短片所需的角色定妝、首尾幀、影片、對白/旁白/音效完全交由 Google Flow 雲端生成，全面暫停本機 ComfyUI 與本機配音/換聲。透過官方 `chrome-devtools-mcp --autoConnect` 連線專用 Chrome，搭配 `flow/flow_stage.py`、`pipeline/template_flow/assemble_flow.py` 與 `tools/preflight.cmd` 完成組裝與自審。已補齊標準 `SKILL.md`、三重鏡像同步與 `opencode.json` 授權。
+
 ### `blender-previs`（3D 空間預演）
 
 山獅霸 AI 短劇的 Blender 預演與交付包，專注於鏡位契約、白模空間防漂移、布置圖檢查與相機軌道運鏡規範。

@@ -45,8 +45,11 @@ raw/
 # Voice Cloner
 skills/voxcpm2-voice-cloner/
 
+# Shanshiba Pure Flow Workflow (nested git repo + CC0 sfx)
+skills/shanshiba-workflow-pure-flow/
+
 # Taigi Teaching Agent
 taigi-teaching-agent/
 
-# chezmoi - ±Æ°£§Ş¯à¸ê®Æ§¨¤¤ chezmoi ­«©R¦Wªº .git ª«¥ó¥Ø¿ı
+# chezmoi - æ’é™¤æŠ€èƒ½è³‡æ–™å¤¾ä¸­ chezmoi é‡å‘½åçš„ .git ç‰©ä»¶ç›®éŒ„
 .chezmoi/dot_gemini/config/skills/*/dot_git/

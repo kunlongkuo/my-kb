@@ -19,7 +19,8 @@
       "hunyuan-browser-3d-animation": "allow",
       "veo_promo_animation": "allow",
       "ai-vlog": "allow",
-      "voxcpm2-voice-cloner": "allow"
+      "voxcpm2-voice-cloner": "allow",
+      "shanshiba-workflow-pure-flow": "allow"
     }
   },
   "mcp": {
