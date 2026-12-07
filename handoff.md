@@ -2,42 +2,44 @@
 
 ## 目前做到哪
 
-**1. 建置並註冊 `shanshiba-workflow-pure-flow` 技能與環境 🎬☁️**
-- **本機倉庫**：已複製 `https://github.com/mathruffian-dot/shanshiba-workflow-pure-flow.git` 至 `skills/shanshiba-workflow-pure-flow/`（已加入 `.gitignore`，含 `flow_stage.py`、`assemble_flow.py`、58 個 CC0 `sfx/` 與 `tools/preflight.cmd`）。
-- **環境建置與驗收**：
-  - `hardware_check.py` 確認無 NVIDIA CUDA GPU（Python 3.14.7 / Node v24.21.0 / ffmpeg 9.0.2 / Chrome 158），走純雲端 Google Flow 路線。
-  - 已安裝 `opencv-python`（`cv2 5.1.0`），並通過 `tools/preflight.py selftest` 全項檢查與 `flow_stage.py check-lines` 測試。
-  - 已執行 `setup/install_chrome_devtools_mcp.py`，將 `chrome-devtools`（`npx.cmd -y chrome-devtools-mcp@1.15.0 --autoConnect`）安全寫入 `C:\Users\Mark\.gemini\config\mcp_config.json`（保留 `editkin`）。
-- **技能標準化與三平台鏡像**：建立標準 `SKILL.md` 並同步至 `skills/shanshiba-workflow-pure-flow/`、`.agents/skills/shanshiba-workflow-pure-flow/` 與 `.opencode/skills/shanshiba-workflow-pure-flow/`（SHA-256 一致），同步更新 `opencode.json`、`AGENTS.md`、`README.md`、`docs/AGENT_SHARED_SKILLS.md` 與 `log.md`。
+**1. 完成主動型 ETF 第 133 次持股日更（20261207）📊**
+- **歷史 Excel**：`wiki/金融投資/主動型ETF持股明細.xlsx` 成功追加 `20261207` 分頁，保留 44 個歷史日期分頁與歷史比對資料無損。
+- **數據量**：涵蓋 31 檔主動型 ETF，共 1,709 筆持股明細。
+- **每日個股合計**：累計已達 31,887 列歷史資料（44 個交易日完整紀錄）。
+- **週加減碼**：週加碼 37 筆、週減碼 58 筆（20261204 → 20261207）。
+- **圖表與儀表板**：
+  - `wiki/金融投資/images/20261207_additions.png`
+  - `wiki/金融投資/images/20261207_reductions.png`
+  - `wiki/金融投資/images/active_etf_top_additions.png`
+  - `wiki/金融投資/images/active_etf_top_reductions.png`
+  - `wiki/金融投資/dashboard_data.js` 重新計算 454 檔股票歷史走勢與技術訊號完成。
+- **變動總覽與彙總**：
+  - `wiki/金融投資/主動型ETF持股變動.md` 已嵌入最新圖表與異動分析。
+  - `wiki/金融投資/主動型ETF持股彙總.md` 與 `台灣ETF比較清單.xlsx` 已完成同步。
 
-**2. 補齊並三平台同步 `voxcpm2-voice-cloner` 技能 + 烘焙食譜歸檔 🧩🥐**
-- 確認並三平台註冊 `voxcpm2-voice-cloner`（已收錄 `Mark`、`嚴心` 聲線）；整理 `天使蛋糕食譜.md`、`蘭姆葡萄夾心餅食譜.md` 並嵌入製作指南圖與完成 `index.md` / `log.md` 歸檔（已於前次 commit `9a73c77` 推送）。
-
-**3. 主動型 ETF 資料庫最新狀態（第 132 次，20261204）📊**
-- `wiki/金融投資/主動型ETF持股明細.xlsx` 已更新至 `20261204`（43 個交易日、31,184 列每日個股合計、451 檔標的 `dashboard_data.js`）。
+**2. `shanshiba-workflow-pure-flow` 與 `voxcpm2-voice-cloner` 技能建置狀態 🎬🎙️**
+- 兩項技能皆已完成三平台 `SKILL.md` 同步與授權設定（已推送至 `origin/main`）。
 
 ## 目前狀態
 
-✅ **全知識庫、Pure Flow 技能與本機後製審查環境皆已建置完成，敏感資訊安全掃描通過。**
-- 🔌 **開拍 Google Flow 前待使用者手動確認 2 步**：
-  1. 在 Antigravity **Settings → Customizations → Installed MCP Servers → Refresh** 啟用 `chrome-devtools`。
-  2. 開啟專用 Chrome 設定檔，前往 `chrome://inspect/#remote-debugging` 勾選 **`Allow remote debugging for this browser instance`**，並登入 `https://flow.google.com/`。
+✅ **全系統正常運作，持股數據庫與儀表板已更新至最新狀態（第 133 次），無任何卡關。**
+- 乾淨工作區，敏感資訊安全掃描通過。
+- 🔌 **Pure Flow 開拍前備忘**：需先於 Antigravity Refresh MCP（`chrome-devtools`），並在專用 Chrome 開啟 `chrome://inspect/#remote-debugging` 與登入 `https://flow.google.com/`。
 - ⚠️ **VoxCPM2 待修備忘**：`skills/voxcpm2-voice-cloner/.venv/pyvenv.cfg` 指向不存在的 `Python312` 路徑，下次使用聲音克隆時再以 `uv` / `install.ps1` 修復 `.venv`。
 
 ## 下一步
 
-1. **2026-12-07（週一）盤後**：執行第 133 次主動型 ETF 持股日更
+1. **2026-12-08（週二）盤後**：執行第 134 次主動型 ETF 持股日更
    ```powershell
    python skills/active-etf-holdings/scripts/collect_active_etf_holdings.py --output-dir wiki/金融投資
    python skills/active-etf-holdings/scripts/add_weekly_summary.py --excel wiki/金融投資/主動型ETF持股明細.xlsx
    python skills/active-etf-holdings/scripts/add_daily_stock_total.py --xlsx wiki/金融投資/主動型ETF持股明細.xlsx
    python skills/active-etf-holdings/scripts/generate_dashboard_data.py
    ```
-2. **純雲端 Google Flow 短片實戰測試（可選）**：完成 Antigravity MCP Refresh 與 Chrome remote debugging 授權後，直接說「用山獅霸純 Flow 做一支短片」測試 `chrome-devtools` 連線 Flow。
-3. **修復 `voxcpm2-voice-cloner/.venv`（要使用聲音克隆時）**：利用 `uv`（已快取 Python 3.12.14）或 `install.ps1` 重建環境。
+2. **純雲端 Google Flow 短片實戰測試（可選）**：完成 Antigravity MCP Refresh 與 Chrome remote debugging 授權後，直接說「用山獅霸純 Flow 做一支短片」。
 
 ## 最後更新
 
-- **日期時間**：2026-12-06（週日）22:42
+- **日期時間**：2026-12-07（週一）21:26
 - **更新者**：Antigravity @ DESKTOP-GIM4VFP
 - **Git push 狀態**：已同步推送至 origin/main
