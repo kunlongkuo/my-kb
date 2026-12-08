@@ -2,17 +2,17 @@
 
 ## 目前做到哪
 
-**1. 完成主動型 ETF 第 133 次持股日更（20261207）📊**
-- **歷史 Excel**：`wiki/金融投資/主動型ETF持股明細.xlsx` 成功追加 `20261207` 分頁，保留 44 個歷史日期分頁與歷史比對資料無損。
-- **數據量**：涵蓋 31 檔主動型 ETF，共 1,709 筆持股明細。
-- **每日個股合計**：累計已達 31,887 列歷史資料（44 個交易日完整紀錄）。
-- **週加減碼**：週加碼 37 筆、週減碼 58 筆（20261204 → 20261207）。
+**1. 完成主動型 ETF 第 134 次持股日更（20261208）📊**
+- **歷史 Excel**：`wiki/金融投資/主動型ETF持股明細.xlsx` 成功追加 `20261208` 分頁，保留 45 個歷史日期分頁與歷史比對資料無損。
+- **數據量**：涵蓋 31 檔主動型 ETF，共 1,717 筆持股明細。
+- **每日個股合計**：累計已達 32,592 列歷史資料（45 個交易日完整紀錄）。
+- **週加減碼**：週加碼 87 筆、週減碼 84 筆（20261204 → 20261208）。
 - **圖表與儀表板**：
-  - `wiki/金融投資/images/20261207_additions.png`
-  - `wiki/金融投資/images/20261207_reductions.png`
+  - `wiki/金融投資/images/20261208_additions.png`
+  - `wiki/金融投資/images/20261208_reductions.png`
   - `wiki/金融投資/images/active_etf_top_additions.png`
   - `wiki/金融投資/images/active_etf_top_reductions.png`
-  - `wiki/金融投資/dashboard_data.js` 重新計算 454 檔股票歷史走勢與技術訊號完成。
+  - `wiki/金融投資/dashboard_data.js` 重新計算 457 檔股票歷史走勢與技術訊號完成。
 - **變動總覽與彙總**：
   - `wiki/金融投資/主動型ETF持股變動.md` 已嵌入最新圖表與異動分析。
   - `wiki/金融投資/主動型ETF持股彙總.md` 與 `台灣ETF比較清單.xlsx` 已完成同步。
@@ -22,14 +22,14 @@
 
 ## 目前狀態
 
-✅ **全系統正常運作，持股數據庫與儀表板已更新至最新狀態（第 133 次），無任何卡關。**
+✅ **全系統正常運作，持股數據庫與儀表板已更新至最新狀態（第 134 次），無任何卡關。**
 - 乾淨工作區，敏感資訊安全掃描通過。
 - 🔌 **Pure Flow 開拍前備忘**：需先於 Antigravity Refresh MCP（`chrome-devtools`），並在專用 Chrome 開啟 `chrome://inspect/#remote-debugging` 與登入 `https://flow.google.com/`。
 - ⚠️ **VoxCPM2 待修備忘**：`skills/voxcpm2-voice-cloner/.venv/pyvenv.cfg` 指向不存在的 `Python312` 路徑，下次使用聲音克隆時再以 `uv` / `install.ps1` 修復 `.venv`。
 
 ## 下一步
 
-1. **2026-12-08（週二）盤後**：執行第 134 次主動型 ETF 持股日更
+1. **2026-12-09（週三）盤後**：執行第 135 次主動型 ETF 持股日更
    ```powershell
    python skills/active-etf-holdings/scripts/collect_active_etf_holdings.py --output-dir wiki/金融投資
    python skills/active-etf-holdings/scripts/add_weekly_summary.py --excel wiki/金融投資/主動型ETF持股明細.xlsx
@@ -40,6 +40,6 @@
 
 ## 最後更新
 
-- **日期時間**：2026-12-07（週一）21:26
+- **日期時間**：2026-12-08（週二）20:35
 - **更新者**：Antigravity @ DESKTOP-GIM4VFP
 - **Git push 狀態**：已同步推送至 origin/main
