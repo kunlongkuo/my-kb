@@ -59,6 +59,7 @@
 | Flow/Veo 宣傳動畫 | `skills/veo_promo_animation` 得獎貼文與活動海報轉 1080p 影片、Google Flow / Veo 片段生成 |
 | AI 旅遊 Vlog 剪輯 | `skills/ai-vlog` 旅遊照片與影片丟給 AI，用講的剪成 9:16 直式 Vlog（滿版裁切、細字排版、HEIC/HDR 防灰、預覽圖自檢、FFmpeg 成片） |
 | 本地聲音克隆 TTS | `skills/voxcpm2-voice-cloner` 基於 VoxCPM2 的個人聲線克隆、多角色對話生成與 Gradio 錄音介面（已同步至三平台 Skill 目錄） |
+| 全媒體轉錄戰情室 | `skills/creator-transcribe` 跨平台本機 Whisper 語音轉錄、SRT 健檢、順稿、SEO/GEO 專欄、社群貼文與視覺/Reels/簡報接棒（已同步至三平台 Skill 目錄） |
 | 社群平台貼文 | `skills/social-post` 社群內容規劃、依授權樣本校準語氣、平台化撰稿與審慎成效檢視 |
 | 技能製造機 | `skills/07-skill-creator` 輔助引導自訂技能設計與生成 |
 | 技能搜尋員 | `skills/08-find-skills` 列出與說明已安裝的技能 |

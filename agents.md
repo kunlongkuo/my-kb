@@ -61,4 +61,5 @@
 4. **需求探索、語音與其他技能**：
    - `skills/rdq-skill/SKILL.md`：RDQ 需求探索四象限結構化訪談法。
    - `skills/voxcpm2-voice-cloner/SKILL.md`：VoxCPM2 本地聲音克隆與語音生成（透過 `.venv` 呼叫 `clone.py` / `dialogue.py` / `app.py` 錄音 UI，已收錄 Mark、嚴心聲線；同步於 `.agents/skills/` 與 `.opencode/skills/`）。
+   - `skills/creator-transcribe/SKILL.md`：Creator Transcribe v2.4.0 跨平台本機語音轉錄、全媒體創作戰情室（SRT 字幕、順稿、標題、Blog SEO/GEO、社群貼文、視覺生圖提示詞）與 Reels/簡報接棒（同步於 `.agents/skills/` 與 `.opencode/skills/`）。
 

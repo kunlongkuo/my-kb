@@ -2,11 +2,15 @@
 
 > 本文件記錄專案的重要里程碑與進度，供 AI Agent 交接或團隊成員快速掌握現況。
 
-## 2026-12-15 ── 主動型 ETF 持股日更（第 138 次）
+## 2026-12-15 ── 主動型 ETF 持股日更（第 138 次）與建置 Creator Transcribe 技能
 
 ### ✅ 完成
 
-1. **主動型 ETF 持股日更（20261215，第 138 次）**：
+1. **建置 `creator-transcribe`（v2.4.0）技能**：
+   - 依 `https://github.com/hsuliang/creator-transcribe-skill` 安裝至 `skills/creator-transcribe/`，並同步 `SKILL.md` 至 `.agents/skills/creator-transcribe/` 與 `.opencode/skills/creator-transcribe/`。
+   - 建立 `.venv`（`Python 3.14.7`），安裝 `faster-whisper 1.2.1`、`opencc`、`yt-dlp`、`imageio-ffmpeg`、`Pillow` 等相依套件，初始化 `config.json`，並通過 `examples/sample.srt` 煙霧測試與 6 項 SRT 健檢。
+   - 更新 `.gitignore` 排除 `.venv/`、`config.json`、`output/`、`inbox/`、`work/` 與 `.blogger_auth.json`，並同步更新 `AGENTS.md` 與 `README.md`。
+2. **主動型 ETF 持股日更（20261215，第 138 次）**：
    - 抓取 31 檔主動型 ETF，共 1,580 筆持股明細，寫入工作表 `20261215`，並與 `20261214` 進行增量差異比對完成（註：`00402A`、`00403A` 當日來源資料未完整揭露）。
    - 每日個股合計：累計 35,384 列歷史數據（49 個交易日完整紀錄）。
    - 週加減碼統計（20261210 → 20261215）：週加碼 107 筆、週減碼 277 筆。

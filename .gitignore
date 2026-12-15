@@ -53,3 +53,12 @@ taigi-teaching-agent/
 
 # chezmoi - 排除技能資料夾中 chezmoi 重命名的 .git 物件目錄
 .chezmoi/dot_gemini/config/skills/*/dot_git/
+
+# Creator Transcribe Skill 個人設定與產出檔
+skills/creator-transcribe/config.json
+skills/creator-transcribe/.blogger_auth.json
+skills/creator-transcribe/prompts/dictionary.json
+skills/creator-transcribe/prompts/series_cta.json
+skills/creator-transcribe/output/
+skills/creator-transcribe/inbox/
+skills/creator-transcribe/work/
