@@ -2,6 +2,34 @@
 
 > 本文件記錄專案的重要里程碑與進度，供 AI Agent 交接或團隊成員快速掌握現況。
 
+## 2026-12-18 ── 主動型 ETF 持股日更（第 141 次）
+
+### ✅ 完成
+
+1. **主動型 ETF 持股日更（20261218，第 141 次）**：
+   - 抓取 31 檔主動型 ETF，共 1,680 筆持股明細，寫入工作表 `20261218`，並與 `20261217` 進行增量差異比對完成。
+   - 每日個股合計：累計 37,469 列歷史數據（52 個交易日完整紀錄）。
+   - 週加減碼統計（20261210 → 20261218）：週加碼 239 筆、週減碼 249 筆。
+2. **圖表與儀表板同步更新**：
+   - 生成買進圖表：`20261218_additions.png` & `active_etf_top_additions.png`。
+   - 生成賣出圖表：`20261218_reductions.png` & `active_etf_top_reductions.png`。
+   - `dashboard_data.js` 重新計算 465 檔個股歷史趨勢、買賣訊號與最新收盤價完成。
+   - 同步更新 `主動型ETF持股彙總.md`、`主動型ETF持股變動.md` 與 `台灣ETF比較清單.xlsx`。
+
+### 📁 更新檔案
+- `wiki/金融投資/主動型ETF持股明細.xlsx`
+- `wiki/金融投資/主動型ETF持股彙總.md`
+- `wiki/金融投資/主動型ETF持股變動.md`
+- `wiki/金融投資/台灣ETF比較清單.xlsx`
+- `wiki/金融投資/images/20261218_additions.png`
+- `wiki/金融投資/images/20261218_reductions.png`
+- `wiki/金融投資/images/active_etf_top_additions.png`
+- `wiki/金融投資/images/active_etf_top_reductions.png`
+- `wiki/金融投資/dashboard_data.js`
+- `每日筆記/2026-12-18.md`
+
+---
+
 ## 2026-12-17 ── 主動型 ETF 持股日更（第 140 次）
 
 ### ✅ 完成
